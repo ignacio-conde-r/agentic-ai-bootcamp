@@ -16,3 +16,7 @@ venv/
 # Environment variables
 .env
 
+# Others:
+.ipynb_checkpoints/
+chroma_db/
+faiss_index/
